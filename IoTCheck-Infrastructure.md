@@ -1,5 +1,3 @@
-# IoTCheck Infrastructure
-
 ![st-architecture](https://user-images.githubusercontent.com/65776676/83045645-b2492580-9ffa-11ea-99b4-566e46aafdcb.png)
 
 We created an [infrastructure](https://github.com/uci-plrg/iotcheck/tree/master/smartthings-infrastructure) for IoTCheck to hook up Groovy apps with the necessary device drivers and API libraries, resembling the actual SmartThings infrastructure.
