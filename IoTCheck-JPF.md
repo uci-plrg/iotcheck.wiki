@@ -1,5 +1,3 @@
-# IoTCheck JPF
-
 If you are not familiar with JPF, please first read the [JPF Wiki](https://github.com/javapathfinder/jpf-core/wiki). JPF was initially only capable of model-checking Java bytecode, but we extended it with the capabilities to also model-check Groovy bytecode. Although Groovy is fundamentally a JVM-based programming language (it uses Groovy libraries written in Java and it runs the bytecode file on JVM under the hood), we could not use JPF directly to instrument Groovy bytecode. Groovy bytecode contains a lot of Java Reflection instructions that have not been supported by the released version of JPF. Thus, we added this support to JPF: we plan to integrate this feature into the official JPF repository in the future. We also modified JPF to only state-match against the state changes occurring at the Groovy app level. Without this modification, JPF would state-match against the state changes occurring at the Groovy library level: this is both unnecessary, and going to consume a lot of memory.
 
 ## Changes from the Official JPF
