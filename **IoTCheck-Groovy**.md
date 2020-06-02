@@ -1,5 +1,3 @@
-# IoTCheck Groovy
-
 When we developed IoTCheck, we used Groovy 2.5.7 and 2.5.8. The SmartThings apps written in the Groovy specification that matches the standards for Groovy 2.5.7/2.5.8.
 
 ## Groovy Compiler
